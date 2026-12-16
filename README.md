@@ -9,8 +9,8 @@ A Python program that simulates Spotify's shuffle feature in the terminal. I bui
 
 ## How to run it
 1. Install Python 3
-2. Download `Shuffle_Simulator.py`
-3. Run `python Shuffle_Simulator.py` (use `python3` on a Mac)
+2. Download `Fin.Shuffle.Simulator.py`
+3. Run `python Fin.Shuffle.Simulator.py` (use `python3` on a Mac)
 
 ## What I used
 Python functions, while loops, conditionals, lists, and the `random` module
